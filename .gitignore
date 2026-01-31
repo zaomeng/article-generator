@@ -1,0 +1,42 @@
+# Build outputs
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+queue_run.log
+
+# Environment
+.env
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Business data (user content)
+business_resources/
+outputs/
+release/
+release_clean/
+
+# Temp files
+*.tmp
+*.bak
+
+# Cookies (sensitive)
+*_cookies.json
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Large directories
+图片库/
+文章/
